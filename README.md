@@ -19,6 +19,8 @@ I have 1+ years of experience building and maintaining REST APIs in .NET with SQ
 
 **Boarding-House Management System**: a full-stack app for owners, managers and cashiers that covers rooms, tenants, contracts and deposits, utility billing, invoices, payments, debt and reports, in Vietnamese and English.
 
+**[Live demo](https://bhms-demo.onrender.com)**: sign in as `owner@local` / `demo`. Sample data, runs in your browser.
+
 <a href="https://github.com/thaibinh-labs">
   <img src="https://raw.githubusercontent.com/thaibinh-labs/BHMS_Frontend/main/docs/images/dashboard.png" alt="BHMS dashboard" width="800">
 </a>
