@@ -54,7 +54,7 @@ I have 1+ years of experience building and maintaining REST APIs in .NET with SQ
 
 ## Education
 
-**Ho Chi Minh City University of Industry and Trade**
+**Ho Chi Minh City University of Industry and Trade**<br>
 B.Sc. in Information Technology · 2026
 
 - GPA **3.89 / 4.0**, Top 3 in cohort
