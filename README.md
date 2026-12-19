@@ -48,7 +48,6 @@ I have 1+ years of experience building and maintaining REST APIs in .NET with SQ
 ## Other Work
 
 - **Research: [Developing a System of Image Retrieval Using Ontology and Deep Learning Model](https://doi.org/10.62985/j.huit_ojs.vol26.no4E.729)**, HUIT Journal of Science, Vol. 26, No. 4E (2026). YOLO segmentation, BLIP and a domain ontology, evaluated on Flickr30k
-- **[Restaurant Management API](https://github.com/vo-thai-binh/Restaurant-Management-Sys-BE-v2)**: REST API with JWT and refresh tokens, Google OAuth, RBAC and Swagger (Laravel, team of 3)
 
 ---
 
